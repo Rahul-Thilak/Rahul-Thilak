@@ -7,7 +7,8 @@
 Transforming business operations through analytics, automation and data-driven decisions.
 
 [LinkedIn](https://www.linkedin.com/in/rahulthilak/) •
-[Portfolio](https://codebasics.io/portfolio/Rahul-Thilak-M-R)
+[Portfolio](https://codebasics.io/portfolio/Rahul-Thilak-M-R) •
+[Contact Me](mailto:rahulthilak12@gmail.com)
 
 </div>
 
@@ -17,14 +18,14 @@ Transforming business operations through analytics, automation and data-driven d
 
 Data Analyst with 4+ years of experience at Tata Consultancy Services across Logistics Analytics, Retail Reporting, Process Automation and Business Intelligence.
 
-My work focuses on helping businesses reduce manual effort, improve operational visibility and make better decisions through SQL, Power BI and Automation.
+My work focuses on helping businesses reduce manual effort, improve operational visibility and make better decisions through SQL, Python, Power BI and Automation.
 
 ### What I Work On
 
 - Power BI Dashboard Development
 - SQL Analytics
-- Process Automation
-- AI-Powered Workflows
+- Python for Data exploration and Cleaning
+- AI-Powered Workflows for Process Automation
 
 
 ---
@@ -103,16 +104,18 @@ Python
 
 ## Featured Projects
 
-### PowerBI Projects (Data Modelling, DAX, Dasboard
-Enterprise reporting solution delivering insights across multiple domains:
+### PowerBI
 
-- Business Intelligence 360 [Finance & Supplychain]
-- Customer Survey Analysis [Marketing & Product Positioning]
+[ DAX | KPI Design | Power Query | Data Modelling | Data Visualization ]
+
+- Finance & Supplychain -> Business Intelligence 360
+- Marketing -> Customer Survey Analysis
 
 ---
 
-### AI Workflow Automation Projects
-Building practical AI-powered workflow solutions using n8n, Power Automate and Make:
+### AI Workflow Automation
+
+[ API Integration | Conversational AI solution | Agentic AI workflow ]
 
 - Live Currency Conversion Tracking
 - Natural language data assistant to query MySQL Database
@@ -120,17 +123,21 @@ Building practical AI-powered workflow solutions using n8n, Power Automate and M
 
 ---
 
+### SQL
+
+[ Joins | CTE | Window Functions | Stored Procedures | Ad-hoc Reporting ]
+
+- Finance & Supply chain Ad-hoc Analysis for Hardware Business
+
+---
+
 ## Professional Highlights
 
-✅ Built Power BI dashboards for logistics KPIs
-
-✅ Automated reconciliation workflows saving hours of manual work weekly
-
-✅ Performed landed cost and freight margin analysis
-
-✅ Managed reporting solutions using SQL and Excel
-
-✅ Developed 15+ business process automations
+- Built Power BI dashboards for logistics KPIs
+- Automated reconciliation workflows saving hours of manual work weekly
+- Performed landed cost and freight margin analysis
+- Managed reporting solutions using SQL and Excel
+- Developed 15+ business process automations
 
 ---
 
