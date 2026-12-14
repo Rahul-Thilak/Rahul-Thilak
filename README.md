@@ -108,7 +108,7 @@ Python
 <tr>
 
 <td width="33%">
-  <img src="Resources/PowerBI/PBI01.png" alt="Project Thumbnail" />
+  <img src="Resources/PowerBI/PBI01v1.png" alt="Project Thumbnail" />
 
 ### Retail Analytics
 
@@ -123,7 +123,7 @@ The BI-360 Project delivers a clear view of business performance to find growth 
 </td>
 
 <td width="33%">
-  <img src="Resources/PowerBI/PBI02.PNG" alt="Project Thumbnail" />
+  <img src="Resources/PowerBI/PBI02v1.png" alt="Project Thumbnail" />
 
 ### Marketing Analytics
 
@@ -137,19 +137,8 @@ Analysis of consumer behavior, brand awareness, and preferences using PBI dashbo
 
 </td>
 
-<td width="33%">
-  <img src="https://via.placeholder.com/400x220" alt="Project Thumbnail" />
-
-### place holder
-
-**Domain:** place holder
-
-desc place holder
-
-<a href="YOUR_PROJECT_LINK">
-  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
-</a>
-
+<td width="33%" style="border:none;">
+&nbsp;
 </td>
 
 </tr>
@@ -214,7 +203,7 @@ AI workflow to Extract unstructured data from invoices.
 <tr>
 
 <td width="33%">
-  <img src="Resources/SQL/SQL01.PNG" alt="Project Thumbnail" />
+  <img src="Resources/SQL/SQL01v1.png" alt="Project Thumbnail" />
 
 ### Sales Analytics
 
@@ -228,69 +217,16 @@ Analyze sales performance, revenue trends, and product insights using Excel.
 
 </td>
 
-<td width="33%">
-  <img src="https://via.placeholder.com/400x220" alt="Project Thumbnail" />
-
-### Supply Chain Dashboard
-
-**Domain:** Logistics
-
-Power BI dashboard tracking inventory, delivery performance, and warehouse KPIs.
-
-<a href="YOUR_PROJECT_LINK">
-  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
-</a>
-
+<td width="33%" style="border:none;">
+&nbsp;
 </td>
 
-<td width="33%">
-  <img src="https://via.placeholder.com/400x220" alt="Project Thumbnail" />
-
-### Customer Insights
-
-**Domain:** Marketing
-
-Customer segmentation and behavior analysis using SQL and Power BI.
-
-<a href="YOUR_PROJECT_LINK">
-  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
-</a>
-
+<td width="33%" style="border:none;">
+&nbsp;
 </td>
 
 </tr>
 </table>
----
-
-
-
-## Featured Projects
-
-### PowerBI
-
-[ DAX | KPI Design | Power Query | Data Modelling | Data Visualization ]
-
-- Finance & Supplychain -> Business Intelligence 360
-- Marketing -> Customer Survey Analysis
-
----
-
-### AI Workflow Automation
-
-[ API Integration | Conversational AI solution | Agentic AI workflow ]
-
-- Live Currency Conversion Tracking
-- Natural language data assistant to query MySQL Database
-- Un-manned Postgres data ingestion
-
----
-
-### SQL
-
-[ Joins | CTE | Window Functions | Stored Procedures | Ad-hoc Reporting ]
-
-- Finance & Supply chain Ad-hoc Analysis for Hardware Business
-
 ---
 
 ## Professional Highlights
