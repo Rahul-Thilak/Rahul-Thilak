@@ -129,7 +129,7 @@ Python
 
 The BI-360 Project delivers a clear view of business performance to find growth opportunities.
 
-<a href="PowerBI/PBI01">
+<a href="Analyst-portfolio/PowerBI/PBI01/">
   <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
 </a>
 
