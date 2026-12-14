@@ -171,7 +171,7 @@ Analysis of consumer behavior, brand awareness, and preferences using PBI dashbo
 
 Extract daily conversion rate for recon in make.
 
-<a href="YOUR_PROJECT_LINK">
+<a href="https://github.com/Rahul-Thilak/Analyst-portfolio/blob/main/AI_WorkflowAutomation/AI01">
   <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
 </a>
 
