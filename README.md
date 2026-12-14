@@ -101,6 +101,63 @@ Python
 
 </div>
 
+---
+<h2>📂 Featured Projects</h2>
+
+<table>
+<tr>
+
+<td width="33%">
+  <img src="https://via.placeholder.com/400x220" alt="Project Thumbnail" />
+
+### Sales Analytics
+
+**Domain:** FMCG
+
+Analyze sales performance, revenue trends, and product insights using Excel.
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+<td width="33%">
+  <img src="https://via.placeholder.com/400x220" alt="Project Thumbnail" />
+
+### Supply Chain Dashboard
+
+**Domain:** Logistics
+
+Power BI dashboard tracking inventory, delivery performance, and warehouse KPIs.
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+<td width="33%">
+  <img src="https://via.placeholder.com/400x220" alt="Project Thumbnail" />
+
+### Customer Insights
+
+**Domain:** Marketing
+
+Customer segmentation and behavior analysis using SQL and Power BI.
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+</tr>
+</table>
+
+---
+
+
 
 ## Featured Projects
 
