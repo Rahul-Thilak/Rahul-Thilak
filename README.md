@@ -103,12 +103,118 @@ Python
 
 ---
 <h2>📂 Featured Projects</h2>
-
+<h3>PowerBI </h3>
 <table>
 <tr>
 
 <td width="33%">
+  <img src="Resources/PowerBI/PBI01.png" alt="Project Thumbnail" />
+
+### Retail Analytics
+
+**Domain:** FMCG
+
+The BI-360 Project delivers a clear view of business performance to find growth opportunities.
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+<td width="33%">
+  <img src="Resources/PowerBI/PBI02.PNG" alt="Project Thumbnail" />
+
+### Marketing Analytics
+
+**Domain:** Marketing
+
+Analysis of consumer behavior, brand awareness, and preferences using PBI dashboards and data-driven strategy.
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+<td width="33%">
   <img src="https://via.placeholder.com/400x220" alt="Project Thumbnail" />
+
+### place holder
+
+**Domain:** place holder
+
+desc place holder
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+</tr>
+</table>
+
+
+<h3> AI Workflow Automation </h3>
+<table>
+<tr>
+
+<td width="33%">
+  <img src="Resources/AI/AI01.png" alt="Project Thumbnail" />
+
+### Live Exchange Rate Update
+
+[Make.com | API | Sheets | Gmail]
+
+Extract daily conversion rate for recon in make.
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+<td width="33%">
+  <img src="Resources/AI/AI02.png" alt="Project Thumbnail" />
+
+### Conversational Query Assistant
+
+[API | n8n | Docker | AI Agent]
+
+Natural Language AI agent to query data from MySQL DB
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+<td width="33%">
+  <img src="Resources/AI/AI03.png" alt="Project Thumbnail" />
+
+### Invoice Data Extraction
+
+[n8n | Docker | OCR | AI Agent]
+
+AI workflow to Extract unstructured data from invoices.
+
+<a href="YOUR_PROJECT_LINK">
+  <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
+</a>
+
+</td>
+
+</tr>
+</table>
+
+
+<h3>SQL</h3>
+<table>
+<tr>
+
+<td width="33%">
+  <img src="Resources/SQL/SQL01.PNG" alt="Project Thumbnail" />
 
 ### Sales Analytics
 
@@ -154,7 +260,6 @@ Customer segmentation and behavior analysis using SQL and Power BI.
 
 </tr>
 </table>
-
 ---
 
 
