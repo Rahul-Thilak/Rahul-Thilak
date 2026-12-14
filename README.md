@@ -144,7 +144,7 @@ The BI-360 Project delivers a clear view of business performance to find growth 
 
 Analysis of consumer behavior, brand awareness, and preferences using PBI dashboards and data-driven strategy.
 
-<a href="YOUR_PROJECT_LINK">
+<a href="https://github.com/Rahul-Thilak/Analyst-portfolio/tree/main/PowerBI/PBI02">
   <img src="https://img.shields.io/badge/See%20My%20Work-2D6CDF?style=for-the-badge" />
 </a>
 
