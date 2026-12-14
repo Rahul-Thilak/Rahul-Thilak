@@ -6,9 +6,22 @@
 
 Transforming business operations through analytics, automation and data-driven decisions.
 
-[LinkedIn](https://www.linkedin.com/in/rahulthilak/) •
-[Portfolio](https://codebasics.io/portfolio/Rahul-Thilak-M-R) •
-[Contact Me](mailto:rahulthilak12@gmail.com)
+<div align="center">
+
+<a href="https://www.linkedin.com/in/rahulthilak/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://codebasics.io/portfolio/Rahul-Thilak-M-R" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-FF6F00?style=for-the-badge&logo=google-chrome&logoColor=white" />
+</a>
+
+<a href="mailto:rahulthilak12@gmail.com">
+  <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
 
 </div>
 
